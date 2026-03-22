@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:orientation="vertical">
+
+    <com.denzcoskun.imageslider.ImageSlider
+        android:layout_width="wrap_content"
+        android:layout_height="230dp"
+        android:id="@+id/RissEventImageslider"
+        android:layout_marginTop="150dp"
+        app:iss_auto_cycle="true"
+        app:iss_period="2000"
+        app:iss_delay="2000"
+        app:iss_text_align="CENTER"
+        app:iss_text_color="@color/white"
+        app:iss_no_dots="false"
+        app:iss_selected_dot="@drawable/default_selected_dot"
+        app:iss_unselected_dot="@drawable/default_unselected_dot"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/Rtv_event_heade"
+            android:text="Upcoming Event"
+            android:textSize="24sp"
+            android:textColor="#000"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="8dp"
+            android:textStyle="bold" />
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/Rtv_event_description"
+            android:text="The Rector has announced a new event in the Hostel!"
+            android:textSize="16sp"
+            android:textColor="#333"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp" />
+
+        <!-- Previous Event Image -->
+        <ImageView
+            android:id="@+id/Riv_previous_event1"
+            android:src="@drawable/hostellogo"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp" />
+
+        <!-- View Details Button -->
+        <Button
+            android:id="@+id/Rbtn_view_detail"
+            android:text="View Details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#3A83F1"
+            android:textColor="#FFF"
+            android:padding="12dp"
+            android:textSize="16sp"
+             />
+
+    </LinearLayout>
+</LinearLayout>

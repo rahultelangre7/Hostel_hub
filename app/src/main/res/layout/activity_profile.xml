@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Profile Image -->
+<ImageView
+    android:id="@+id/img_profile"
+    android:layout_width="120dp"
+    android:layout_height="120dp"
+    android:layout_marginBottom="8dp"
+    android:src="@drawable/teacher"
+    android:contentDescription="Profile Image"
+    android:scaleType="centerCrop"
+
+    android:importantForAccessibility="yes" />
+
+    <!-- Button to change image from gallery -->
+<Button
+android:id="@+id/btn_change_image"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Change Picture"
+android:padding="12dp"
+android:minHeight="48dp"/>
+
+
+    <!-- Button to capture from camera -->
+<Button
+android:id="@+id/btn_camera"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text=" Camera"
+android:drawableLeft="@drawable/ic_camera"
+android:drawablePadding="8dp"
+android:layout_marginTop="8dp"
+android:minHeight="48dp"
+android:padding="12dp" />
+
+    <!-- Name -->
+<EditText
+android:id="@+id/et_name"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Name"
+android:inputType="textPersonName"
+    android:drawableLeft="@drawable/name"
+    android:drawablePadding="10sp"
+android:layout_marginTop="16dp"
+android:minHeight="48dp"
+android:padding="12dp" />
+<EditText
+android:id="@+id/et_enroll"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Enroll no."
+    android:drawableLeft="@drawable/enroll"
+    android:drawablePadding="10sp"
+android:inputType="textPersonName"
+android:layout_marginTop="16dp"
+android:minHeight="48dp"
+android:padding="12dp" />
+<EditText
+android:id="@+id/et_year"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+    android:drawableLeft="@drawable/year"
+    android:drawablePadding="10sp"
+android:hint="Year of study"
+android:inputType="textPersonName"
+android:layout_marginTop="16dp"
+android:minHeight="48dp"
+android:padding="12dp" />
+<EditText
+android:id="@+id/et_dept"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Department"
+    android:drawableLeft="@drawable/department"
+    android:drawablePadding="10sp"
+android:inputType="textPersonName"
+android:layout_marginTop="16dp"
+android:minHeight="48dp"
+android:padding="12dp" />
+
+    <!-- Email -->
+<EditText
+android:id="@+id/et_hostel"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Hostel"
+    android:drawableLeft="@drawable/hostel"
+    android:drawablePadding="10sp"
+android:inputType="textEmailAddress"
+android:layout_marginTop="8dp"
+android:minHeight="48dp"
+android:padding="12dp"
+android:autofillHints="emailAddress" />
+
+    <!-- Mobile -->
+<EditText
+android:id="@+id/et_room"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Room"
+    android:drawableLeft="@drawable/room"
+    android:drawablePadding="10sp"
+android:layout_marginTop="8dp"
+android:minHeight="48dp"
+android:padding="12dp"
+    />
+
+        <EditText
+            android:id="@+id/et_percentage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Percentage"
+            android:drawableLeft="@drawable/percent"
+            android:drawablePadding="10sp"
+
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            />
+
+        <EditText
+            android:id="@+id/et_category"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Category"
+            android:drawableLeft="@drawable/categoryofs"
+            android:drawablePadding="10sp"
+
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            />
+<EditText
+android:id="@+id/et_pname"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Parents Name"
+    android:drawableLeft="@drawable/parentname"
+    android:drawablePadding="10sp"
+
+android:layout_marginTop="8dp"
+android:minHeight="48dp"
+android:padding="12dp"
+    />
+<EditText
+android:id="@+id/et_pno"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:hint="Parents No."
+android:inputType="phone"
+    android:drawableLeft="@drawable/phone"
+    android:drawablePadding="10sp"
+android:layout_marginTop="8dp"
+android:minHeight="48dp"
+android:padding="12dp"
+android:autofillHints="phone" />
+
+    <!-- Progress Label -->
+<TextView
+android:id="@+id/tv_progress_label"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Profile Completion"
+android:layout_marginTop="16dp"
+android:textStyle="bold" />
+
+    <!-- ProgressBar -->
+<ProgressBar
+android:id="@+id/progress_bar"
+style="@android:style/Widget.ProgressBar.Horizontal"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:progress="0"
+android:max="100"
+android:layout_marginTop="8dp" />
+
+    <!-- Save Button -->
+<Button
+android:id="@+id/btn_save"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Save"
+android:layout_marginTop="16dp"
+android:minHeight="48dp"
+android:padding="12dp" />
+
+    <!-- Send Button -->
+<Button
+android:id="@+id/btn_send"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Send"
+android:layout_marginTop="8dp"
+android:minHeight="48dp"
+android:padding="12dp" />
+
+    <!-- Display Saved Profile -->
+<TextView
+android:id="@+id/tv_saved_profile_title"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Saved Profile"
+android:textStyle="bold"
+android:textSize="18sp"
+android:layout_marginTop="24dp" />
+
+<TextView
+android:id="@+id/tv_saved_name"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Name: " />
+
+<TextView
+android:id="@+id/tv_saved_enroll"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Enroll: " />
+
+<TextView
+android:id="@+id/tv_saved_year"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Year of Study: " />
+<TextView
+android:id="@+id/tv_saved_dept"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Department: " />
+<TextView
+android:id="@+id/tv_saved_hostel"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Hostel: " />
+<TextView
+android:id="@+id/tv_saved_room"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Allocated Room: " />
+        <TextView
+            android:id="@+id/tv_saved_percentage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Percentage: " />
+
+        <TextView
+            android:id="@+id/tv_saved_cast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Category: " />
+<TextView
+android:id="@+id/tv_saved_pname"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Parents Name: " />
+<TextView
+android:id="@+id/tv_saved_pno"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Parents No.: " />
+
+
+
+
+    </LinearLayout>
+    </ScrollView>

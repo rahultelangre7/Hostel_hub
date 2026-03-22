@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/homenav"
+        android:title="Home"
+        android:icon="@drawable/home"
+        />
+
+
+
+    <item
+        android:id="@+id/homeBottomEvent"
+        android:title="Event"
+        android:icon="@drawable/event"
+        />
+    <item
+        android:id="@+id/homeAttendance"
+        android:title="Attendance"
+        android:icon="@drawable/complaint"
+       />
+
+
+    <item
+        android:id="@+id/homeBottomComplaint"
+        android:title="Complaint"
+        android:icon="@drawable/getpass"
+        />
+
+
+
+
+</menu>

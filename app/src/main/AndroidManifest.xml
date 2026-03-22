@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/iconhome"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Hostelhub2"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".MatoshriSummaryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SavitriSummaryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SavitriattendActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MatoshriattendActivity"
+            android:exported="false" />
+        <activity
+            android:name=".JijauSummaryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".JijauattendActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GatePassActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminGatepassActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MatoshriActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBar" />
+        <activity
+            android:name=".AdminHomeActivity"
+            android:exported="true"
+            android:theme="@style/ShowActionBar" />
+        <activity
+            android:name=".MessActivity"
+            android:exported="true"
+            android:theme="@style/ShowActionBar" />
+        <activity
+            android:name=".SavitriActivity"
+            android:exported="true"
+            android:theme="@style/ShowActionBar" />
+        <activity
+            android:name=".JijauActivity"
+            android:exported="true"
+            android:theme="@style/ShowActionBar" />
+        <activity
+            android:name=".AboutUsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SettingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".contactusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true"
+            android:theme="@style/ShowActionBar" />
+        <activity
+            android:name=".RegistrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RectorLogActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WhoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

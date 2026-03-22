@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+
+
+
+    <item
+        android:id="@+id/menuHomeSetting"
+        android:title="Emergency Contacts"
+        app:showAsAction="never"
+        />
+
+    <item
+        android:id="@+id/menuHomeContactUs"
+        android:title="Contact Us"
+        app:showAsAction="never"
+        />
+    <item
+        android:id="@+id/menuHomeAboutUs"
+        android:title="About Us"
+        app:showAsAction="never"/>
+
+
+
+    <item
+        android:id="@+id/menuHomeLogout"
+        android:title="Logout"
+        app:showAsAction="never"
+        android:icon="@drawable/icon_logout"
+        />
+    <item
+        android:id="@+id/menuHomeMyProfile"
+        android:title="My Profile"
+        app:showAsAction="always"
+        android:icon="@drawable/icon_myprofile"/>
+    <item
+        android:id="@+id/menuHomeGatepass"
+        android:title="Getepass"
+        app:showAsAction="always"
+        android:icon="@drawable/getpass"/>
+
+
+
+</menu>

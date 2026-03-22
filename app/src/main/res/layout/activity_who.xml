@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".WhoActivity"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="180sp"
+        android:fontFamily="serif"
+        android:gravity="center"
+        android:text="I am "
+        android:textColor="#2B0901"
+        android:textSize="45sp"
+        android:textStyle="bold"
+
+
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginTop="80dp"
+        android:orientation="horizontal"
+
+        >
+
+
+        <ImageView
+            android:id="@+id/ivrector"
+            android:layout_width="170dp"
+            android:layout_height="200dp"
+
+            android:layout_marginLeft="6dp"
+            android:src="@drawable/admin"
+
+            />
+
+        <ImageView
+            android:id="@+id/ivstudent"
+            android:layout_width="170dp"
+            android:layout_height="200dp"
+            android:layout_marginLeft="30sp"
+            android:src="@drawable/students"
+
+            /></LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:orientation="horizontal">
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRector"
+            android:layout_width="118dp"
+            android:layout_height="45dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginRight="90sp"
+            android:layout_marginBottom="8sp"
+            android:background="@drawable/shapewho"
+            android:text="Admin"
+            android:textColor="@color/white"
+            android:textSize="17sp"
+            android:layout_marginLeft="25dp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnStudent"
+            android:layout_width="118dp"
+            android:layout_height="45dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginRight="20sp"
+            android:layout_marginBottom="12sp"
+            android:background="@drawable/shapewho"
+            android:text="Student"
+            android:textColor="@color/white"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

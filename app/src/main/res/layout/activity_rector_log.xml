@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".WhoActivity">
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"
+        app:lottie_autoPlay="true"
+        app:lottie_repeatCount="10"
+        app:lottie_repeatMode="restart"
+        app:lottie_rawRes="@raw/stafflogo"
+        app:lottie_url="REPLACE_JSON_URL"
+        android:layout_marginLeft="50dp"
+        />
+
+    <androidx.cardview.widget.CardView
+        android:layout_marginTop="300dp"
+        android:layout_width="match_parent"
+        android:layout_height="420dp"
+        app:cardBackgroundColor="#290901"
+        app:cardCornerRadius="24sp"
+        app:cardElevation="24sp"
+
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8sp"
+                android:fontFamily="serif"
+                android:gravity="center"
+                android:text="Login Here"
+                android:textColor="#F8BF15"
+                android:textSize="24sp"
+                android:textStyle="bold"
+
+
+                />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="50sp"
+                android:id="@+id/etLoginname"
+                android:hint="Full Name"
+                android:drawablePadding="10sp"
+                android:paddingStart="15sp"
+                android:drawableLeft="@drawable/name"
+                android:background="@drawable/etbgshape"
+                android:textColorHint="#FFAB00"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:inputType="text"
+                android:layout_margin="8sp" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="50sp"
+                android:id="@+id/etLoginUsername"
+                android:hint="Usename"
+                android:layout_margin="6sp"
+                android:drawablePadding="10sp"
+                android:paddingStart="15sp"
+                android:drawableLeft="@drawable/person"
+                android:background="@drawable/etbgshape"
+                android:textColorHint="#FFAB00"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:inputType="text"
+                />
+
+
+            <EditText
+                android:id="@+id/etLoginPassword"
+                android:layout_width="match_parent"
+                android:layout_height="50sp"
+                android:layout_margin="6sp"
+                android:background="@drawable/etbgshape"
+                android:drawableLeft="@drawable/lock"
+                android:drawablePadding="10sp"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:paddingLeft="15sp"
+                android:textColorHint="#FFAB00"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="50sp"
+                android:id="@+id/etMobileno"
+                android:hint="Mobile No."
+                android:layout_margin="6sp"
+                android:drawablePadding="10sp"
+                android:paddingStart="15sp"
+                android:drawableLeft="@drawable/phone"
+                android:background="@drawable/etbgshape"
+                android:textColorHint="#FFAB00"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:inputType="text"
+                />
+
+            <CheckBox
+                android:id="@+id/checkboxshow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:fontFamily="serif"
+                android:text="Show Password"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnLoginlogin"
+                android:layout_width="147dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/shapewho"
+                android:text="Login"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp"
+                />
+
+
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+
+</RelativeLayout>

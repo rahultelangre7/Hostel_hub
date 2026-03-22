@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MyprofileActivity"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+        <ImageView
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:id="@+id/ivMyProfilepicture"
+            android:src="@drawable/icon_profile_picture"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp"
+            android:scaleType="centerCrop"
+            />
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/btnMyprofilechangeprofilephoto"
+            android:text="Change Profile Photo"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:fontFamily="cursive"
+            android:layout_margin="16sp"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:id="@+id/tvMyProfilename"
+            android:hint="Name:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:layout_margin="16sp"
+            android:drawablePadding="10sp"
+            android:layout_gravity="center_vertical"
+            android:drawableLeft="@drawable/name"
+            android:paddingLeft="14dp"
+            android:background="@drawable/myprofileshape"
+
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:id="@+id/tvMyProfileEnrolleno"
+            android:hint="Enroll No:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+
+            android:layout_margin="16sp"
+            android:paddingStart="15sp"
+            android:drawablePadding="10sp"
+            android:padding="10dp"
+            android:layout_gravity="center_vertical"
+            android:drawableLeft="@drawable/enroll"
+            android:paddingLeft="12dp"
+            android:background="@drawable/myprofileshape"
+
+            />
+
+        <TextView
+            android:id="@+id/tvMyProfileyear"
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:hint="Year Of Study:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:layout_margin="16sp"
+            android:layout_gravity="center_vertical"
+            android:drawableLeft="@drawable/study"
+            android:drawablePadding="12sp"
+            android:paddingLeft="12dp"
+            android:padding="10dp"
+            android:background="@drawable/myprofileshape"
+
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:id="@+id/tvMyProfilDepartment"
+            android:hint="Department:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:layout_margin="16sp"
+            android:layout_gravity="center_vertical"
+            android:paddingStart="15sp"
+            android:drawablePadding="10sp"
+            android:drawableLeft="@drawable/department"
+            android:paddingLeft="12dp"
+            android:background="@drawable/myprofileshape"
+
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:id="@+id/tvMyProfileHostel"
+            android:hint="Preferred Hostel:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:layout_margin="16sp"
+            android:paddingStart="15sp"
+            android:drawablePadding="10sp"
+            android:layout_gravity="center_vertical"
+            android:drawableLeft="@drawable/hostel"
+            android:paddingLeft="12dp"
+            android:background="@drawable/myprofileshape"
+
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:id="@+id/tvMyProfileAllocatedRoom"
+            android:hint="Allocated Room:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:layout_margin="16sp"
+            android:paddingStart="15sp"
+            android:drawablePadding="10sp"
+            android:layout_gravity="center_vertical"
+            android:drawableLeft="@drawable/room"
+            android:paddingLeft="12dp"
+            android:background="@drawable/myprofileshape"
+
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:id="@+id/tvMyParentName"
+            android:hint="Parent Name:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:layout_margin="16sp"
+            android:paddingStart="15sp"
+            android:drawablePadding="10sp"
+            android:layout_gravity="center_vertical"
+            android:drawableLeft="@drawable/parentname"
+            android:paddingLeft="12dp"
+            android:background="@drawable/myprofileshape"
+
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:id="@+id/tvMyProfileParentMobileno"
+            android:hint="Parent Mobile No:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:layout_margin="16sp"
+            android:paddingStart="15sp"
+            android:drawablePadding="10sp"
+            android:layout_gravity="center_vertical"
+            android:drawableLeft="@drawable/mobile"
+            android:paddingLeft="12dp"
+            android:background="@drawable/myprofileshape"
+
+            />
+
+
+
+    </LinearLayout>
+</ScrollView>
